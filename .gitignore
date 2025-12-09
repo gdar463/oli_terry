@@ -1,3 +1,4 @@
 build/
 incoming
 download_input_*.txt
+output.txt
