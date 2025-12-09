@@ -5,5 +5,5 @@ cmake --build build -t Download
 if [ $? -eq 0 ]; then
     cd Download
     echo
-    build/download "${@:1}" 2>&1
+    ../build/download "${@:1}" 2>&1
 fi
