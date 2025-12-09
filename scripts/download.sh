@@ -1,10 +1,9 @@
 #!/bin/bash
 
+cd /home/dario/projects/cpp/oli_terry
 cmake --build build -t Download
 if [ $? -eq 0 ]; then
-    if [[ "${PWD}" != "/home/dario/projects/cpp/scuola/Download/" ]]; then
-        cd Download
-    fi
+    cd Download
     echo
-    ../build/download "${@:1}" 2>&1
+    build/download "${@:1}" 2>&1
 fi

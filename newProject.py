@@ -29,6 +29,7 @@ with open("CMakeLists.txt", "rt") as f:
         sys.exit(1)
 
 bashFileReplacements = {
+    "{{dir}}": os.path.dirname(os.path.realpath(__file__)),
     "{{projectName}}": project,
     "{{projectFile}}": projectLower
 }
